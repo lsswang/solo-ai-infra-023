@@ -1,0 +1,1199 @@
+{
+  "layout": "strided",
+  "pad_columns": 3,
+  "kernel_version": 1,
+  "n_layers": 64,
+  "total_logical_cells": 200000,
+  "native": {
+    "global": {
+      "max_absdiff": 63,
+      "sel_cell": 50503,
+      "sel_a": 50503,
+      "sel_b": 50628,
+      "valid_count": 192143,
+      "has_pair": 1,
+      "layers": 64
+    },
+    "layers": [
+      {
+        "max_absdiff": 58,
+        "sel_cell": 398,
+        "sel_a": 398,
+        "sel_b": 523,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 43,
+        "sel_cell": 3354,
+        "sel_a": 3354,
+        "sel_b": 3479,
+        "valid_count": 3001,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 46,
+        "sel_cell": 7411,
+        "sel_a": 7411,
+        "sel_b": 7536,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 55,
+        "sel_cell": 11813,
+        "sel_a": 11813,
+        "sel_b": 11938,
+        "valid_count": 3000,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 44,
+        "sel_cell": 14501,
+        "sel_a": 14501,
+        "sel_b": 14626,
+        "valid_count": 3028,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 16139,
+        "sel_a": 16139,
+        "sel_b": 16264,
+        "valid_count": 3011,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 48,
+        "sel_cell": 18959,
+        "sel_a": 18959,
+        "sel_b": 19084,
+        "valid_count": 3008,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 43,
+        "sel_cell": 23009,
+        "sel_a": 23009,
+        "sel_b": 23134,
+        "valid_count": 3008,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 26206,
+        "sel_a": 26206,
+        "sel_b": 26331,
+        "valid_count": 3016,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 30603,
+        "sel_a": 30603,
+        "sel_b": 30728,
+        "valid_count": 2989,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 39,
+        "sel_cell": 33587,
+        "sel_a": 33587,
+        "sel_b": 33712,
+        "valid_count": 2988,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 36,
+        "sel_cell": 36160,
+        "sel_a": 36160,
+        "sel_b": 36285,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 50,
+        "sel_cell": 39719,
+        "sel_a": 39719,
+        "sel_b": 39844,
+        "valid_count": 2984,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 41935,
+        "sel_a": 41935,
+        "sel_b": 42060,
+        "valid_count": 2997,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 53,
+        "sel_cell": 44865,
+        "sel_a": 44865,
+        "sel_b": 44990,
+        "valid_count": 3000,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 47625,
+        "sel_a": 47625,
+        "sel_b": 47750,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 63,
+        "sel_cell": 50503,
+        "sel_a": 50503,
+        "sel_b": 50628,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 55703,
+        "sel_a": 55703,
+        "sel_b": 55828,
+        "valid_count": 2964,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 38,
+        "sel_cell": 57722,
+        "sel_a": 57722,
+        "sel_b": 57847,
+        "valid_count": 3017,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 57,
+        "sel_cell": 60261,
+        "sel_a": 60261,
+        "sel_b": 60386,
+        "valid_count": 3009,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 38,
+        "sel_cell": 63781,
+        "sel_a": 63781,
+        "sel_b": 63906,
+        "valid_count": 2993,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 43,
+        "sel_cell": 66090,
+        "sel_a": 66090,
+        "sel_b": 66215,
+        "valid_count": 2996,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 71746,
+        "sel_a": 71746,
+        "sel_b": 71871,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 74093,
+        "sel_a": 74093,
+        "sel_b": 74218,
+        "valid_count": 3016,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 46,
+        "sel_cell": 75410,
+        "sel_a": 75410,
+        "sel_b": 75535,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 39,
+        "sel_cell": 79053,
+        "sel_a": 79053,
+        "sel_b": 79178,
+        "valid_count": 3020,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 37,
+        "sel_cell": 82456,
+        "sel_a": 82456,
+        "sel_b": 82581,
+        "valid_count": 2994,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 85226,
+        "sel_a": 85226,
+        "sel_b": 85351,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 89939,
+        "sel_a": 89939,
+        "sel_b": 90064,
+        "valid_count": 3013,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 92623,
+        "sel_a": 92623,
+        "sel_b": 92748,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 95876,
+        "sel_a": 95876,
+        "sel_b": 96001,
+        "valid_count": 3004,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 51,
+        "sel_cell": 98601,
+        "sel_a": 98601,
+        "sel_b": 98726,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 56,
+        "sel_cell": 102460,
+        "sel_a": 102460,
+        "sel_b": 102585,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 103824,
+        "sel_a": 103824,
+        "sel_b": 103949,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 54,
+        "sel_cell": 107896,
+        "sel_a": 107896,
+        "sel_b": 108021,
+        "valid_count": 2991,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 48,
+        "sel_cell": 111112,
+        "sel_a": 111112,
+        "sel_b": 111237,
+        "valid_count": 3005,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 51,
+        "sel_cell": 113660,
+        "sel_a": 113660,
+        "sel_b": 113785,
+        "valid_count": 2987,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 54,
+        "sel_cell": 118486,
+        "sel_a": 118486,
+        "sel_b": 118611,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 48,
+        "sel_cell": 119741,
+        "sel_a": 119741,
+        "sel_b": 119866,
+        "valid_count": 3002,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 124636,
+        "sel_a": 124636,
+        "sel_b": 124761,
+        "valid_count": 3018,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 46,
+        "sel_cell": 125072,
+        "sel_a": 125072,
+        "sel_b": 125197,
+        "valid_count": 3000,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 51,
+        "sel_cell": 129837,
+        "sel_a": 129837,
+        "sel_b": 129962,
+        "valid_count": 3002,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 58,
+        "sel_cell": 133455,
+        "sel_a": 133455,
+        "sel_b": 133580,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 50,
+        "sel_cell": 135837,
+        "sel_a": 135837,
+        "sel_b": 135962,
+        "valid_count": 3029,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 138514,
+        "sel_a": 138514,
+        "sel_b": 138639,
+        "valid_count": 2988,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 142909,
+        "sel_a": 142909,
+        "sel_b": 143034,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 50,
+        "sel_cell": 145494,
+        "sel_a": 145494,
+        "sel_b": 145619,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 147913,
+        "sel_a": 147913,
+        "sel_b": 148038,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 151461,
+        "sel_a": 151461,
+        "sel_b": 151586,
+        "valid_count": 3004,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 154160,
+        "sel_a": 154160,
+        "sel_b": 154285,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 59,
+        "sel_cell": 156826,
+        "sel_a": 156826,
+        "sel_b": 156951,
+        "valid_count": 3028,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 35,
+        "sel_cell": 161183,
+        "sel_a": 161183,
+        "sel_b": 161308,
+        "valid_count": 2985,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 163963,
+        "sel_a": 163963,
+        "sel_b": 164088,
+        "valid_count": 2988,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 168287,
+        "sel_a": 168287,
+        "sel_b": 168412,
+        "valid_count": 2996,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 170528,
+        "sel_a": 170528,
+        "sel_b": 170653,
+        "valid_count": 3012,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 36,
+        "sel_cell": 172489,
+        "sel_a": 172489,
+        "sel_b": 172614,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 60,
+        "sel_cell": 175029,
+        "sel_a": 175029,
+        "sel_b": 175154,
+        "valid_count": 3009,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 179487,
+        "sel_a": 179487,
+        "sel_b": 179612,
+        "valid_count": 2985,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 184102,
+        "sel_a": 184102,
+        "sel_b": 184227,
+        "valid_count": 3007,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 56,
+        "sel_cell": 185132,
+        "sel_a": 185132,
+        "sel_b": 185257,
+        "valid_count": 3007,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 189723,
+        "sel_a": 189723,
+        "sel_b": 189848,
+        "valid_count": 2985,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 193318,
+        "sel_a": 193318,
+        "sel_b": 193443,
+        "valid_count": 3012,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 58,
+        "sel_cell": 195795,
+        "sel_a": 195795,
+        "sel_b": 195920,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 199053,
+        "sel_a": 199053,
+        "sel_b": 199178,
+        "valid_count": 3012,
+        "has_pair": 1,
+        "cal_version": 7
+      }
+    ],
+    "valid": {
+      "count": 192143,
+      "first": 0,
+      "last": 199999,
+      "sha256": "d75e588de6065befb8df78bd271908eb11690258a12c56bb82502b42e7201dbc"
+    }
+  },
+  "reference": {
+    "global": {
+      "max_absdiff": 63,
+      "sel_cell": 50503,
+      "sel_a": 50503,
+      "sel_b": 50628,
+      "valid_count": 192143,
+      "has_pair": 1,
+      "layers": 64
+    },
+    "layers": [
+      {
+        "max_absdiff": 58,
+        "sel_cell": 398,
+        "sel_a": 398,
+        "sel_b": 523,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 43,
+        "sel_cell": 3354,
+        "sel_a": 3354,
+        "sel_b": 3479,
+        "valid_count": 3001,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 46,
+        "sel_cell": 7411,
+        "sel_a": 7411,
+        "sel_b": 7536,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 55,
+        "sel_cell": 11813,
+        "sel_a": 11813,
+        "sel_b": 11938,
+        "valid_count": 3000,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 44,
+        "sel_cell": 14501,
+        "sel_a": 14501,
+        "sel_b": 14626,
+        "valid_count": 3028,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 16139,
+        "sel_a": 16139,
+        "sel_b": 16264,
+        "valid_count": 3011,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 48,
+        "sel_cell": 18959,
+        "sel_a": 18959,
+        "sel_b": 19084,
+        "valid_count": 3008,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 43,
+        "sel_cell": 23009,
+        "sel_a": 23009,
+        "sel_b": 23134,
+        "valid_count": 3008,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 26206,
+        "sel_a": 26206,
+        "sel_b": 26331,
+        "valid_count": 3016,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 30603,
+        "sel_a": 30603,
+        "sel_b": 30728,
+        "valid_count": 2989,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 39,
+        "sel_cell": 33587,
+        "sel_a": 33587,
+        "sel_b": 33712,
+        "valid_count": 2988,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 36,
+        "sel_cell": 36160,
+        "sel_a": 36160,
+        "sel_b": 36285,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 50,
+        "sel_cell": 39719,
+        "sel_a": 39719,
+        "sel_b": 39844,
+        "valid_count": 2984,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 41935,
+        "sel_a": 41935,
+        "sel_b": 42060,
+        "valid_count": 2997,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 53,
+        "sel_cell": 44865,
+        "sel_a": 44865,
+        "sel_b": 44990,
+        "valid_count": 3000,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 47625,
+        "sel_a": 47625,
+        "sel_b": 47750,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 63,
+        "sel_cell": 50503,
+        "sel_a": 50503,
+        "sel_b": 50628,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 55703,
+        "sel_a": 55703,
+        "sel_b": 55828,
+        "valid_count": 2964,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 38,
+        "sel_cell": 57722,
+        "sel_a": 57722,
+        "sel_b": 57847,
+        "valid_count": 3017,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 57,
+        "sel_cell": 60261,
+        "sel_a": 60261,
+        "sel_b": 60386,
+        "valid_count": 3009,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 38,
+        "sel_cell": 63781,
+        "sel_a": 63781,
+        "sel_b": 63906,
+        "valid_count": 2993,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 43,
+        "sel_cell": 66090,
+        "sel_a": 66090,
+        "sel_b": 66215,
+        "valid_count": 2996,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 71746,
+        "sel_a": 71746,
+        "sel_b": 71871,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 74093,
+        "sel_a": 74093,
+        "sel_b": 74218,
+        "valid_count": 3016,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 46,
+        "sel_cell": 75410,
+        "sel_a": 75410,
+        "sel_b": 75535,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 39,
+        "sel_cell": 79053,
+        "sel_a": 79053,
+        "sel_b": 79178,
+        "valid_count": 3020,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 37,
+        "sel_cell": 82456,
+        "sel_a": 82456,
+        "sel_b": 82581,
+        "valid_count": 2994,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 85226,
+        "sel_a": 85226,
+        "sel_b": 85351,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 89939,
+        "sel_a": 89939,
+        "sel_b": 90064,
+        "valid_count": 3013,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 92623,
+        "sel_a": 92623,
+        "sel_b": 92748,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 95876,
+        "sel_a": 95876,
+        "sel_b": 96001,
+        "valid_count": 3004,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 51,
+        "sel_cell": 98601,
+        "sel_a": 98601,
+        "sel_b": 98726,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 56,
+        "sel_cell": 102460,
+        "sel_a": 102460,
+        "sel_b": 102585,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 45,
+        "sel_cell": 103824,
+        "sel_a": 103824,
+        "sel_b": 103949,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 54,
+        "sel_cell": 107896,
+        "sel_a": 107896,
+        "sel_b": 108021,
+        "valid_count": 2991,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 48,
+        "sel_cell": 111112,
+        "sel_a": 111112,
+        "sel_b": 111237,
+        "valid_count": 3005,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 51,
+        "sel_cell": 113660,
+        "sel_a": 113660,
+        "sel_b": 113785,
+        "valid_count": 2987,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 54,
+        "sel_cell": 118486,
+        "sel_a": 118486,
+        "sel_b": 118611,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 48,
+        "sel_cell": 119741,
+        "sel_a": 119741,
+        "sel_b": 119866,
+        "valid_count": 3002,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 124636,
+        "sel_a": 124636,
+        "sel_b": 124761,
+        "valid_count": 3018,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 46,
+        "sel_cell": 125072,
+        "sel_a": 125072,
+        "sel_b": 125197,
+        "valid_count": 3000,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 51,
+        "sel_cell": 129837,
+        "sel_a": 129837,
+        "sel_b": 129962,
+        "valid_count": 3002,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 58,
+        "sel_cell": 133455,
+        "sel_a": 133455,
+        "sel_b": 133580,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 50,
+        "sel_cell": 135837,
+        "sel_a": 135837,
+        "sel_b": 135962,
+        "valid_count": 3029,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 138514,
+        "sel_a": 138514,
+        "sel_b": 138639,
+        "valid_count": 2988,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 142909,
+        "sel_a": 142909,
+        "sel_b": 143034,
+        "valid_count": 3003,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 50,
+        "sel_cell": 145494,
+        "sel_a": 145494,
+        "sel_b": 145619,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 147913,
+        "sel_a": 147913,
+        "sel_b": 148038,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 41,
+        "sel_cell": 151461,
+        "sel_a": 151461,
+        "sel_b": 151586,
+        "valid_count": 3004,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 154160,
+        "sel_a": 154160,
+        "sel_b": 154285,
+        "valid_count": 3010,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 59,
+        "sel_cell": 156826,
+        "sel_a": 156826,
+        "sel_b": 156951,
+        "valid_count": 3028,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 35,
+        "sel_cell": 161183,
+        "sel_a": 161183,
+        "sel_b": 161308,
+        "valid_count": 2985,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 163963,
+        "sel_a": 163963,
+        "sel_b": 164088,
+        "valid_count": 2988,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 42,
+        "sel_cell": 168287,
+        "sel_a": 168287,
+        "sel_b": 168412,
+        "valid_count": 2996,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 170528,
+        "sel_a": 170528,
+        "sel_b": 170653,
+        "valid_count": 3012,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 36,
+        "sel_cell": 172489,
+        "sel_a": 172489,
+        "sel_b": 172614,
+        "valid_count": 2998,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 60,
+        "sel_cell": 175029,
+        "sel_a": 175029,
+        "sel_b": 175154,
+        "valid_count": 3009,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 179487,
+        "sel_a": 179487,
+        "sel_b": 179612,
+        "valid_count": 2985,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 40,
+        "sel_cell": 184102,
+        "sel_a": 184102,
+        "sel_b": 184227,
+        "valid_count": 3007,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 56,
+        "sel_cell": 185132,
+        "sel_a": 185132,
+        "sel_b": 185257,
+        "valid_count": 3007,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 189723,
+        "sel_a": 189723,
+        "sel_b": 189848,
+        "valid_count": 2985,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 49,
+        "sel_cell": 193318,
+        "sel_a": 193318,
+        "sel_b": 193443,
+        "valid_count": 3012,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 58,
+        "sel_cell": 195795,
+        "sel_a": 195795,
+        "sel_b": 195920,
+        "valid_count": 2999,
+        "has_pair": 1,
+        "cal_version": 7
+      },
+      {
+        "max_absdiff": 47,
+        "sel_cell": 199053,
+        "sel_a": 199053,
+        "sel_b": 199178,
+        "valid_count": 3012,
+        "has_pair": 1,
+        "cal_version": 7
+      }
+    ],
+    "valid": {
+      "count": 192143,
+      "first": 0,
+      "last": 199999,
+      "sha256": "d75e588de6065befb8df78bd271908eb11690258a12c56bb82502b42e7201dbc"
+    }
+  },
+  "identical": true,
+  "differences": []
+}

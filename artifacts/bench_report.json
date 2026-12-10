@@ -1,0 +1,75 @@
+{
+  "kernel_version": 1,
+  "python": "3.11.2",
+  "n_layers": 64,
+  "total_logical_cells": 200000,
+  "rounds": 3,
+  "rss_limit_mib": 48.0,
+  "layouts": {
+    "row_major": {
+      "layout": "row_major",
+      "pad_columns": 0,
+      "native_rounds_s": [
+        0.001597699010744691,
+        0.0014857439964544028,
+        0.0013820399908581749
+      ],
+      "reference_rounds_s": [
+        0.042593776001012884,
+        0.04258035898965318,
+        0.043022594996728
+      ],
+      "native_median_s": 0.0014857439964544028,
+      "native_min_s": 0.0013820399908581749,
+      "reference_min_s": 0.04258035898965318,
+      "speedup_minratio": 30.809787901443425,
+      "speedup_median_ratio": 28.668314395117314,
+      "valid_count": 192143,
+      "max_absdiff": 63,
+      "sel_cell": 50503,
+      "correct_vs_reference": true,
+      "memory": {
+        "baseline_rss_mib": 17.2734375,
+        "peak_rss_mib": 21.609375,
+        "resident_increment_mib": 4.3359375,
+        "after_rss_mib": 17.2734375,
+        "regularized_temps_bytes": 800000,
+        "regularized_flags_bytes": 200000
+      }
+    },
+    "strided": {
+      "layout": "strided",
+      "pad_columns": 3,
+      "native_rounds_s": [
+        0.001374831990688108,
+        0.00136316500720568,
+        0.0014503290003631264
+      ],
+      "reference_rounds_s": [
+        0.04230636800639331,
+        0.0427938110078685,
+        0.04256427699874621
+      ],
+      "native_median_s": 0.001374831990688108,
+      "native_min_s": 0.00136316500720568,
+      "reference_min_s": 0.04230636800639331,
+      "speedup_minratio": 31.03539760979938,
+      "speedup_median_ratio": 30.95962072968832,
+      "valid_count": 192143,
+      "max_absdiff": 63,
+      "sel_cell": 50503,
+      "correct_vs_reference": true,
+      "memory": {
+        "baseline_rss_mib": 19.22265625,
+        "peak_rss_mib": 23.55859375,
+        "resident_increment_mib": 4.3359375,
+        "after_rss_mib": 19.22265625,
+        "regularized_temps_bytes": 819200,
+        "regularized_flags_bytes": 204800
+      }
+    }
+  },
+  "max_native_footprint_mib": 4.3359375,
+  "rss_within_limit": true,
+  "all_requirements_met": true
+}
